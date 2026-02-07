@@ -1,0 +1,41 @@
+# Repository Description for GitHub
+
+## Short Description (for GitHub "About" section)
+```
+🛡️ RoadSafe - A modern web application for road accident prevention featuring interactive danger zone maps, real-time weather alerts, and driver safety assessments. Built with React, Vite, and Leaflet.
+```
+
+## Commit Message for Initial Push
+```
+Initial commit: RoadSafe web application
+
+Features:
+- Interactive danger zone map with 6 Indian cities
+- Real-time weather alerts with safety tips  
+- Driver safety checklist and reaction time test
+- Fully responsive design
+- Modern UI with glassmorphism effects
+```
+
+## Repository Topics/Tags
+```
+react
+vite
+leaflet
+road-safety
+weather-api
+maps
+india
+safety
+driver-awareness
+accident-prevention
+javascript
+responsive-design
+web-app
+```
+
+## Website URL (after deployment)
+```
+https://roadsafe.vercel.app
+(or your deployed URL)
+```
